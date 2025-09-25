@@ -1,0 +1,17 @@
+<section class="content">
+    <div class="container">
+        <div class="content__box">
+            <div class="content__cards cards">
+                <h2 class="cards__title">Результаты поиска</h2>
+                <div class="cards__box">
+                    @for(film of films; track film.id){
+
+                    <app-card [film]="film"></app-card>
+                    }
+
+                </div>
+            </div>
+            <app-sidebar> </app-sidebar>
+        </div>
+    </div>
+</section>

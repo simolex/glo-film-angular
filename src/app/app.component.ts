@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Film } from './models/film.model';
 
 @Component({
   selector: 'app-root',
@@ -6,4 +7,6 @@ import { Component } from '@angular/core';
   styleUrl: './app.component.css'
 })
 export class AppComponent {
+
 }
+

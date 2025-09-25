@@ -1,8 +1,9 @@
 <section class="search">
     <div class="container">
         <div class="search-box">
-            <input type="text" placeholder="Что хотите посмотреть?" id="search-input">
-            <button class="button" id="search-button">
+            <input [value]="searchString" type="text" placeholder="Что хотите посмотреть?" id="search-input"
+                (input)="updateValue($event)">
+            <button class="button" id="search-button" (click)="updateSearch($event)">
                 <img src="./img/icons/search.svg" alt="search">
                 <span>Найти</span>
             </button>

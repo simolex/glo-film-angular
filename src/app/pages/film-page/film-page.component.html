@@ -1,0 +1,29 @@
+<section class="content">
+    <div class="container">
+        <div class="content__box">
+            <div class="content__film film">
+                @if(film){
+                <div class="film__image"><img [src]="film.image" [alt]="film.title"></div>
+                <div class="film__description">
+                    <div class="film_info">
+                        <div class="film__title">
+                            <h4>{{ film.title }}, </h4>
+                            <span>{{ film.originalTitle }} </span>
+                        </div>
+                        <p class="film__subtitle">{{ film.category }}</p>
+                        <div class="film__rating">{{film.rating}}</div>
+                        <div class="film__text-wrap">
+                            <div class="film__text">{{film.description}}
+                            </div>
+
+                        </div>
+                    </div>
+                    <button class="film__button">Смотреть</button>
+                </div>
+                }
+            </div>
+
+            <app-sidebar> </app-sidebar>
+        </div>
+    </div>
+</section>

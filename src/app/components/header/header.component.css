@@ -8,6 +8,11 @@
     justify-content: space-between;
 }
 
+.header__logo {
+    text-decoration: none;
+    color: #000;
+}
+
 .header__title {
     margin: 0;
     font-size: 24px;

@@ -6,4 +6,5 @@ export interface Film {
     rating: number;
     image: string;
     link: string;
+    description?: string;
 }
